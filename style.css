@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  color-scheme: dark;
+  --bg: #0b1714;
+  --panel: #11231e;
+  --panel-edge: rgba(207, 225, 211, .13);
+  --text: #edf3ed;
+  --muted: #a7b8ad;
+  --accent: #b8d7b5;
+  --accent-dark: #14251e;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; color: var(--text);
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(102, 146, 112, .22), transparent 52%),
+    linear-gradient(145deg, #0a1512, #10211b 55%, #0a1512);
+  font-family: "DM Sans", sans-serif;
+  display: grid; place-items: center; padding: 32px 18px;
+}
+.shell { width: min(100%, 620px); }
+.brand { display: flex; align-items: center; gap: 16px; margin: 0 0 34px; }
+.mark {
+  width: 58px; height: 58px; display: grid; place-items: center;
+  border: 1px solid rgba(184, 215, 181, .55); color: var(--accent);
+  font: 800 15px "Manrope", sans-serif; letter-spacing: .08em;
+  background: rgba(184, 215, 181, .06);
+}
+.eyebrow { color: var(--accent); font-size: 10px; font-weight: 700; letter-spacing: .19em; margin: 0 0 7px; }
+h1 { font: 700 clamp(20px, 4vw, 27px) "Manrope", sans-serif; margin: 0; letter-spacing: -.035em; }
+.panel {
+  border: 1px solid var(--panel-edge); background: rgba(17, 35, 30, .92);
+  padding: clamp(26px, 6vw, 42px); box-shadow: 0 24px 80px rgba(0,0,0,.28);
+}
+h2 { font: 700 26px "Manrope", sans-serif; margin: 0 0 9px; letter-spacing: -.035em; }
+.muted, .footer-note { color: var(--muted); }
+.muted { margin: 0 0 29px; font-size: 14px; }
+form { display: grid; gap: 10px; }
+label { font-size: 12px; font-weight: 600; color: #d6e2d8; margin-top: 8px; }
+input {
+  width: 100%; border: 1px solid rgba(207,225,211,.19); background: #0b1915;
+  color: var(--text); padding: 14px 13px; border-radius: 2px; font: inherit;
+  outline: none;
+}
+input:focus { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(184,215,181,.12); }
+button {
+  border: 0; background: var(--accent); color: #12231b; padding: 14px 17px;
+  margin-top: 14px; font: 700 13px "DM Sans", sans-serif; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+}
+button:hover { background: #d0e5cc; }
+.error { color: #ffb4a8; min-height: 18px; margin: 2px 0 0; font-size: 12px; }
+.status-line { color: var(--accent); font-size: 10px; font-weight: 700; letter-spacing: .16em; margin-bottom: 24px; }
+.status-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); margin-right: 8px; }
+.lead { color: var(--muted); margin: 0; font-size: 15px; }
+.rule { height: 1px; background: var(--panel-edge); margin: 27px 0; }
+.statement { line-height: 1.7; font-size: 15px; }
+.notice { margin-top: 27px; padding: 17px; border-left: 2px solid #9db99c; background: rgba(184,215,181,.06); }
+.notice strong { font-size: 12px; letter-spacing: .04em; }
+.notice p { color: var(--muted); font-size: 12px; line-height: 1.65; margin: 8px 0 0; }
+.secondary { background: transparent; border: 1px solid var(--panel-edge); color: var(--text); margin-top: 26px; }
+.secondary:hover { background: rgba(255,255,255,.06); }
+footer { text-align: center; margin-top: 26px; color: #d0dbd1; font-size: 11px; }
+footer p { margin: 6px 0; }
+.footer-note { font-size: 10px; }
+[hidden] { display: none !important; }
+@media (max-width: 420px) { .brand { align-items: flex-start; } .mark { width: 49px; height: 49px; flex: 0 0 49px; } }

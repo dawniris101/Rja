@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251f">
+  <meta name="description" content="China Biological Works — corporate information portal.">
+  <title>China Biological Works</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="brand">
+      <div class="mark" aria-hidden="true">CBW</div>
+      <div>
+        <p class="eyebrow">CORPORATE INFORMATION PORTAL</p>
+        <h1>China Biological Works</h1>
+      </div>
+    </header>
+
+    <section id="login-panel" class="panel login-panel">
+      <p class="eyebrow">RESTRICTED ACCESS</p>
+      <h2>Company portal</h2>
+      <p class="muted">Sign in to view the corporate information page.</p>
+      <form id="login-form">
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button type="submit">Sign in <span aria-hidden="true">→</span></button>
+        <p id="login-error" class="error" role="alert" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="company-panel" class="panel company-panel" hidden>
+      <div class="status-line"><span class="status-dot"></span> CORPORATE INFORMATION</div>
+      <h2>China Biological Works</h2>
+      <p class="lead">Biological engineering and applied biological sciences.</p>
+      <div class="rule"></div>
+      <p class="statement">This page is the corporate information portal for China Biological Works.</p>
+      <div class="notice">
+        <strong>Verification notice</strong>
+        <p>Government backing, official status, and biological engineering certifications have not been independently verified for this website. No affiliation with or endorsement by any government authority is represented here.</p>
+      </div>
+      <button id="logout" class="secondary" type="button">Sign out</button>
+    </section>
+
+    <footer>
+      <p>© 2026 China Biological Works. All rights reserved.</p>
+      <p class="footer-note">Corporate information portal · Status and credentials subject to verification</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
